@@ -1,6 +1,11 @@
 <ion-content [fullscreen]="true">
 
-    <ion-button color="secondary">Teste</ion-button>
-    
+    <ion-row *ngFor="let produto of this.lista_compras">
+        <ion-col>Nome: {{ produto.nome }} </ion-col>
+        <ion-col>Preço: {{ produto.preco }} </ion-col>
+        <ion-col>Marca: {{ produto.marca }} </ion-col>
+        <ion-col *ngIf="produto.promocao" style="color: blue">Promoção: Sim</ion-col>
+        <ion-col *ngIf="!produto.promocao" style="color: red">Promoção: Não</ion-col>
+    </ion-row>
     
 </ion-content>

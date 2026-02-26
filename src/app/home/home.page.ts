@@ -12,17 +12,11 @@ import { Router } from '@angular/router';
 })
 export class HomePage {
 
-  pokemon:any = {
-    nome: null,
-    poder: null
-  };
-
-  constructor( 
-    public crudService: CrudService
-  ){ }
-
-  enviar() {
-    this.crudService.insert(this.pokemon, 'pokemons');
-  }
+  lista_compras: any = [
+    { nome: "fígado", preco: 26.0, marca: "friboi", promocao: true },
+    { nome: "chocolate branco", preco: 2.50, marca: "laka", promocao: false },
+    { nome: "tabaco", preco: 10.0, marca: "marlboro", promocao: false },
+    { nome: "refrigerante", preco: 10.0, marca: "coca-cola", promocao: false }
+  ];
 
 }
