@@ -12,17 +12,17 @@ import { Router } from '@angular/router';
 })
 export class HomePage {
 
-  pokemon:any = {
-    nome: null,
-    poder: null
-  };
+  veiculo: any = {
+    modelo: null,
+    marca: null,
+    cor: null
+  } 
 
-  constructor( 
-    public crudService: CrudService
-  ){ }
+  veiculos: any = [];
 
-  enviar() {
-    this.crudService.insert(this.pokemon, 'pokemons');
+  adicionar(){
+    this.veiculos.push(this.veiculo);
+    // código precisa de correção, está utilizando o mesmo objeto para adicionar vários veículos, o que faz com que os dados sejam sobrescritos
   }
 
 }
