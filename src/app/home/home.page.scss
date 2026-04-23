@@ -1,28 +1,67 @@
+:host{
+    --white: rgb(253, 253, 248);
+    --black: rgb(24, 24, 26);
+}
 ion-row{
     width: 100%;
     height: 100vh;
+    background-color: var(--white);
 }
 .image{
-    background-image: url(https://images.pexels.com/photos/12219606/pexels-photo-12219606.jpeg);
-    background-size: cover;
+    background-image: url(https://images.pexels.com/photos/26734441/pexels-photo-26734441.jpeg);
+    background-size: 100%;
 }
 .content{
-    display: flex;
-    flex-direction: column;
-
-}
-.card{
-    width: auto;
-    height: 100vh;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
 }
-ion-item{
-    width: 100%;
+h1{
+    text-align: center;
+    color: var(--black);
+    font-size: 50px;
+    font-weight: bold;
 }
 ion-button{
-    width: 100%;
-    max-width: 200px;
+    width: 200px;
+    color: var(--white);
+    font-size: 18px;
+}
+.cadastro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.criar-conta{
+    --background: rgb(10, 132, 141);
+}
+ion-input{
+    width: 130%;
+    margin: 15px;
+    color: var(--black);
+    font-size: 18px;
+    border-bottom: 1px solid var(--black);
+    --highlight-color-focused: var(--black);   /* cor ao clicar */
+    --highlight-height: 3px; 
+}
+.login{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.facebook {
+  --background: rgb(14, 33, 196);
+}
+
+.twitter {
+  --background: rgb(19, 115, 194);
+}
+
+.google {
+  --background: rgb(189, 35, 15);
+}
+p{
+    color: var(--black);
+    font-size: 18px;
 }
